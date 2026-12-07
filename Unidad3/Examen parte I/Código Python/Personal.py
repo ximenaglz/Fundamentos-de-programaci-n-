@@ -1,0 +1,18 @@
+print("Ingresa el nombre del cocinero")
+nom1 = str(input())
+print("Ingresa el sueldo del cocinero")
+sueldo1 = float(input())
+print("Ingresa la especialidad del cocinero")
+esp = str(input())
+
+print("Ingresa el nombre del cajero")
+nom2 = str(input())
+print("Ingresa el sueldo del cajero")
+sueldo2 = float(input())
+print("Ingresa el número de caja")
+num = int(input())
+print("Ingrese la cantidad que cobra el cajero un en día")
+cant = float(input())
+
+print("Hola me llamo", nom1, "soy el cocinero, mi especialidad es cocinar", esp, "y mi sueldo es de", sueldo1, "pesos")
+print("Hola me llamo", nom2, "soy el cajero, mi numero de caja es la" ,num, "En un día cobro alrededor de", cant, "pesos y mi sueldo es de", sueldo2, "pesos")
